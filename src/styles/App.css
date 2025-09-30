@@ -1,0 +1,70 @@
+body {
+  margin: 0;
+  background-image: url('https://i.imgur.com/ryAywRk.png');
+  background-repeat: repeat;
+  background-size: contain;
+  background-attachment: fixed;
+
+  overflow-x: hidden; /* horizontal */
+  overflow-y: auto; /* vertical mantém se necessário */
+
+  padding: 5px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pokedex {
+  height: 90vh;
+  width: 75vw;
+  background-color: #ff0000;
+  border-radius: 20px;
+  box-sizing: border-box;
+  display: flex;
+}
+.menu {
+  background-color: #420202;
+  height: 100%;
+  width: 30%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.results {
+  background-color: #ffffff;
+  height: 90%;
+  width: 70%;
+  margin: 10px;
+
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap; /* Cards em uma linha só */
+  gap: 1rem; /* Espaço entre os cards */
+
+  align-items: center;
+  justify-content: flex-start; /* Começa no início */
+
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+
+  overflow-x: auto; /* Ativa scroll horizontal */
+  scroll-behavior: smooth; /* Rola suave ao usar scroll programático */
+}
+
+/* Remove a barra de rolagem no Firefox/Chrome se quiser */
+.results::-webkit-scrollbar {
+  height: 8px;
+}
+
+.results::-webkit-scrollbar-thumb {
+  background-color: rgba(0, 0, 0, 0.3);
+  border-radius: 4px;
+}
+
+.results::-webkit-scrollbar-track {
+  background-color: rgba(0, 0, 0, 0.1);
+}

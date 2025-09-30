@@ -1,0 +1,81 @@
+.pokeCard {
+  background: linear-gradient(135deg, #000000, #8e1c26);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 2%;
+  border-radius: 15px;
+  box-shadow: 0 1vh 2vh rgba(0, 0, 0, 0.3);
+  color: white;
+  font-family: 'Poppins', sans-serif;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+  width: 40%; /* largura relativa à tela ou container */
+  min-width: 200px; /* largura mínima para não ficar muito pequeno */
+  max-width: 250px; /* largura máxima */
+  box-sizing: border-box;
+}
+
+.pokeCard:hover {
+  transform: scale(1.03);
+  box-shadow: 0 1.5vh 3vh rgba(0, 0, 0, 0.5);
+}
+
+.pokeCard img {
+  width: 80%; /* tamanho proporcional ao card */
+  height: auto;
+  margin: 2% 0;
+  image-rendering: pixelated;
+}
+
+.pokeCard h1 {
+  font-size: 1.2em; /* tamanho relativo ao card */
+  margin: 0.5em 0;
+  text-transform: capitalize;
+  letter-spacing: 1px;
+}
+
+.pokeCard h3 {
+  margin: 0.5em 0 0.3em;
+  font-size: 1em;
+  font-weight: 500;
+  color: #ffd166;
+}
+
+/* lista dentro do card */
+ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em;
+  justify-content: center;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+ul li {
+  flex: 1 1 calc(33.33% - 0.5em);
+  background: rgba(255, 255, 255, 0.1);
+  padding: 0.4em 0.3em;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 0.8em;
+  font-weight: 500;
+  color: #f0f0f0;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: background 0.2s ease;
+}
+
+ul li:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* container que segura os cards */
+.cardsContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2%;
+  justify-content: center;
+}
